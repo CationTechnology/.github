@@ -133,5 +133,5 @@ If you find our open-source software helpful, please scan the QR code below to b
 
 ## Contact
 
-- Website: https://gitee.com/Cation_git
+- Website: https://gitee.com/CationTechnology  https://github.com/CationTechnology
 - Email: linxinh@qq.com
